@@ -2,6 +2,13 @@
 
 格式照 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，版本号照语义化版本。
 
+## 0.2.4
+
+包名从 `cn-apis` 正式改为 **`cn-api`**，与仓库同名。实测：`cn-api` 能发，`cnapi` 不能——
+npm 的相似名判定把 `cnapi` 判给短名 `cn`/`hapi`/`chai`，而带连字符的写法通过了。
+
+`cn-apis` 与 `cnapigw` 两个已发布的包保留作为备用安装名。
+
 ## 0.2.3（cn-api 首版）
 
 **cn-api 这条线从这里开始**，与 [pscly/dsh-api](https://github.com/pscly/dsh-api) 同源，npm 包名 `cn-apis`

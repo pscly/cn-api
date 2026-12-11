@@ -30,7 +30,7 @@
 ## 装
 
 ```sh
-dsh plugin --profile <你的 profile> add cn-apis
+dsh plugin --profile <你的 profile> add cn-api
 ```
 
 > **名字这件事**：产品、仓库、设置项都叫 `dsh-api`；npm 包名是 `dsh-apis`，因为 npm 上的
