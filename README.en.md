@@ -1,4 +1,4 @@
-# dsh-api · AI Gateway
+# cn-api · AI Gateway
 
 [![ci](https://github.com/pscly/dsh-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pscly/dsh-api/actions/workflows/ci.yml)
 [![license: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](LICENSE)
@@ -33,14 +33,10 @@ This plugin turns those four chores into one sign-in:
 ## Install
 
 ```sh
-dsh plugin --profile <your-profile> add dsh-apis
+dsh plugin --profile <your-profile> add cn-api
 ```
 
-> **About the name**: the product, the repository and the settings section are `dsh-api`; the npm
-> package is `dsh-apis`, because the npm name `dsh-api` is held by a third-party placeholder. Market
-> search indexes the package name with prefix matching, so searching `dsh-api` still finds it.
-
-To track `main` instead: `add github:pscly/dsh-api`. The settings section is labelled `dsh-api`.
+To track `main` instead: `add github:pscly/cn-api`. The settings section is labelled `dsh-api`.
 
 Then point it at your site in that profile's `cordis.patch.yml`:
 

@@ -1,10 +1,6 @@
 # cn-api · AI 网关
 
-> 这个仓库是 **cn-api**：AI 网关插件的第三条发布线，npm 包名 `cn-apis`（`cnapi` 被 npm 判定与短名
-> `hapi`/`chai` 相似，发布被 403 拒绝）。上游是 [pscly/dsh-api](https://github.com/pscly/dsh-api)（npm `dsh-apis`），
-> 代码同源、设置页同样显示「AI 网关」，三条线各自发布、插件 id 不同，可并存。
-
-[![ci](https://github.com/pscly/dsh-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pscly/dsh-api/actions/workflows/ci.yml)
+[![ci](https://github.com/pscly/cn-api/actions/workflows/ci.yml/badge.svg)](https://github.com/pscly/cn-api/actions/workflows/ci.yml)
 [![license: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0--only-blue.svg)](LICENSE)
 [![node](https://img.shields.io/badge/node-%3E%3D22-brightgreen.svg)](package.json)
 [![dsh](https://img.shields.io/badge/dsh-0.2.2--rc.1%20..%200.3-4d6bfe.svg)](package.json)
@@ -33,11 +29,7 @@
 dsh plugin --profile <你的 profile> add cn-api
 ```
 
-> **名字这件事**：产品、仓库、设置项都叫 `dsh-api`；npm 包名是 `dsh-apis`，因为 npm 上的
-> `dsh-api` 已被第三方以 0.0.1 占位。市场搜索用的是包名/关键词，`dsh-apis` 以 `dsh-api` 为前缀，
-> 搜 `dsh-api` 能命中。
-
-想跟着 main 走：`add github:pscly/cn-api`。插件在设置页里显示为 **AI 网关**，设置项标签是 `dsh-api`。
+想跟着 main 走：`add github:pscly/cn-api`。插件在设置页里显示为 **AI 网关**。
 
 然后在同一个 profile 的 `cordis.patch.yml` 里填站点地址：
 
